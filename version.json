@@ -1,7 +1,7 @@
 {
-    "versionCode":  11,
-    "versionName":  "4.1.0-NATIVE-TVOS",
-    "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "Fiabilite reseau (DNS Cloudflare, anti-coupures Live \u0026 bascule HLS), mode tampon memorise par chaine, protection anti-crash et fermeture propre.",
-    "mandatory":  false
+  "versionCode": 12,
+  "versionName": "4.1.1-NATIVE-TVOS",
+  "apkUrl": "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
+  "changelog": "• Decodage logiciel Dolby (AC3/E-AC3/DTS/TrueHD) avec downmix stereo PCM\n• Selecteur de piste audio ajoute en Live TV (Menu Tampon / touche Jaune)\n• Affichage complet des flux Sport (4K, FHD, HD, SD) et mode Sport assoupli (2.0s)",
+  "mandatory": false
 }
