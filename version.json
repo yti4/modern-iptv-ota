@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "4.1.1-NATIVE-TVOS",
+  "versionCode": 13,
+  "versionName": "4.1.2-NATIVE-TVOS",
   "apkUrl": "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-  "changelog": "• Decodage logiciel Dolby (AC3/E-AC3/DTS/TrueHD) avec downmix stereo PCM\n• Selecteur de piste audio ajoute en Live TV (Menu Tampon / touche Jaune)\n• Affichage complet des flux Sport (4K, FHD, HD, SD) et mode Sport assoupli (2.0s)",
+  "changelog": "• Decodage logiciel Dolby (AC3/E-AC3/DTS/TrueHD) avec downmix stereo PCM\n• Correctif lecture chaines stereo/mono (matrice audio 1ch/2ch)\n• Selecteur de piste audio en Live TV & flux Sport complets (4K/FHD/HD/SD)",
   "mandatory": false
 }
