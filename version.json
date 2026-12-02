@@ -1,1 +1,7 @@
-{"apkUrl":"https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk","changelog":"v4.1.7 : Recherche Universelle et filtre Direct TV corriges sur les chaines (des 2 lettres) avec onglet TOUT en premier, badge etoile dore bien visible sur les chaines favorites, Bibliotheque reorganisee (Tout / Chaines / Films / Series avec reprendre + favoris), boutons et icones corriges sur les fiches Series sans debordement au focus, et bascule directe LibVLC optimisee pour les flux 4K/DV.","mandatory":false,"versionCode":18,"versionName":"4.1.7-NATIVE-TVOS"}
+{
+    "versionCode":  19,
+    "versionName":  "4.1.8-NATIVE-TVOS",
+    "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
+    "changelog":  "v4.1.8 : Recherche universelle corrigee et acceleree (chaines Direct TV affichees au meme format que Direct TV, filtre Ma langue / Toutes langues, suppression des textes en double), Bibliotheque fluide et navigable vers le bas, boutons d\u0027onglets harmonises (Tout / Chaines / Films / Series), et ajout/retrait aux favoris declenche pendant le maintien long sans tremblement ni ouverture du lecteur.",
+    "mandatory":  false
+}
