@@ -1,7 +1,7 @@
 {
-    "versionCode":  23,
-    "versionName":  "4.2.2-NATIVE-TVOS",
+    "versionCode":  24,
+    "versionName":  "4.2.3-NATIVE-TVOS",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.2.2 : Redirection du profil Dolby Vision (hev1.08.06) vers le decodeur materiel HEVC dans ExoPlayer sur les sticks 1080p, evitant le crash 4003 et le gel sur VLC logiciel.",
+    "changelog":  "v4.2.3 : Retablit le decodage materiel LibVLC (allowHw=true) apres erreur ExoPlayer 4003 sur les flux 4K Dolby Vision au lieu du decodage logiciel CPU qui figeait l\u0027image.",
     "mandatory":  false
 }
