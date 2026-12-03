@@ -1,7 +1,7 @@
 {
-    "versionCode":  24,
-    "versionName":  "4.2.3-NATIVE-TVOS",
+    "versionCode":  25,
+    "versionName":  "4.2.4-NATIVE-TVOS",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.2.3 : Retablit le decodage materiel LibVLC (allowHw=true) apres erreur ExoPlayer 4003 sur les flux 4K Dolby Vision au lieu du decodage logiciel CPU qui figeait l\u0027image.",
+    "changelog":  "v4.2.4 : Retablit --no-drop-late-frames, --no-skip-frames, cache VOD 4s et FFmpeg 4 threads rapide dans LibVLC pour eviter l\u0027ecran fige sur les flux 4K Dolby Vision / HEVC sur stick 1080p.",
     "mandatory":  false
 }
