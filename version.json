@@ -1,7 +1,7 @@
 {
-    "versionCode":  25,
-    "versionName":  "4.2.4-NATIVE-TVOS",
+    "versionCode":  26,
+    "versionName":  "4.2.5-HYTV",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.2.4 : Retablit --no-drop-late-frames, --no-skip-frames, cache VOD 4s et FFmpeg 4 threads rapide dans LibVLC pour eviter l\u0027ecran fige sur les flux 4K Dolby Vision / HEVC sur stick 1080p.",
+    "changelog":  "v4.2.5 : L\u0027application s\u0027appelle desormais HYTV avec son nouveau logo et sa nouvelle banniere Android TV.",
     "mandatory":  false
 }
