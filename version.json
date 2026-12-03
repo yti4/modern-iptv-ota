@@ -1,7 +1,7 @@
 {
-    "versionCode":  20,
-    "versionName":  "4.1.9-NATIVE-TVOS",
+    "versionCode":  21,
+    "versionName":  "4.2.0-NATIVE-TVOS",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.1.9 : Indicateur anime pendant la recherche et touche Entree/Loupe reactive, sections separees dans Tout (Chaines Direct TV vs Films \u0026 Series) pour ne plus melanger les formats de tuiles, demarrage/seek rapide et anti-gel video sur les series/VOD (dont Kaamelott), choix manuel de la ville meteo dans Reglages, et bandeau Heros plus opaque et lisible.",
+    "changelog":  "v4.2.0 : Correction du blocage image noire / chargement lent sur les series 4K (Cars : Sur la route) en conservant le decodeur materiel Amlogic dans ExoPlayer sur les appareils 1080p au lieu de forcer VLC logiciel sans image.",
     "mandatory":  false
 }
