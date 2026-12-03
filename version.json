@@ -1,7 +1,7 @@
 {
-    "versionCode":  22,
-    "versionName":  "4.2.1-NATIVE-TVOS",
+    "versionCode":  23,
+    "versionName":  "4.2.2-NATIVE-TVOS",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.2.1 : Suppression de SeekParameters.CLOSEST_SYNC et du declenchement premature VLC a 4,5 s qui figait l\u0027image tout en laissant le son sur les series/VOD Amlogic.",
+    "changelog":  "v4.2.2 : Redirection du profil Dolby Vision (hev1.08.06) vers le decodeur materiel HEVC dans ExoPlayer sur les sticks 1080p, evitant le crash 4003 et le gel sur VLC logiciel.",
     "mandatory":  false
 }
