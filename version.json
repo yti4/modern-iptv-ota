@@ -1,7 +1,7 @@
 {
-    "versionCode":  19,
-    "versionName":  "4.1.8-NATIVE-TVOS",
+    "versionCode":  20,
+    "versionName":  "4.1.9-NATIVE-TVOS",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.1.8 : Recherche universelle corrigee et acceleree (chaines Direct TV affichees au meme format que Direct TV, filtre Ma langue / Toutes langues, suppression des textes en double), Bibliotheque fluide et navigable vers le bas, boutons d\u0027onglets harmonises (Tout / Chaines / Films / Series), et ajout/retrait aux favoris declenche pendant le maintien long sans tremblement ni ouverture du lecteur.",
+    "changelog":  "v4.1.9 : Indicateur anime pendant la recherche et touche Entree/Loupe reactive, sections separees dans Tout (Chaines Direct TV vs Films \u0026 Series) pour ne plus melanger les formats de tuiles, demarrage/seek rapide et anti-gel video sur les series/VOD (dont Kaamelott), choix manuel de la ville meteo dans Reglages, et bandeau Heros plus opaque et lisible.",
     "mandatory":  false
 }
