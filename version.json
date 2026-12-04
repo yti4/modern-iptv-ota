@@ -1,7 +1,7 @@
 {
-    "versionCode":  30,
-    "versionName":  "4.3.2-HYTV",
+    "versionCode":  31,
+    "versionName":  "4.3.3-HYTV",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.3.2-HYTV : Couleur d\u0027accentuation Gris neutre appliquee par defaut pour tout le monde (Bleu, Vert, Rouge, Gris en Reglages) et correction finale du contraste en Mode Sombre.",
+    "changelog":  "v4.3.3-HYTV : Couleur Gris en premiere position (Gris, Bleu, Vert, Rouge) et suppression des boutons Actualiser et Changer de Compte pour plus de fiabilite.",
     "mandatory":  false
 }
