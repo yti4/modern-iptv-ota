@@ -4,11 +4,11 @@ Dépôt public officiel pour la distribution et les mises à jour automatiques O
 
 ## Dernière version publiée
 
-- **Version** : `4.3.1-HYTV` (`versionCode 29`)
-- **APK** : `app-debug.apk` (107424130 octets, signé avec `release.keystore`)
+- **Version** : `4.3.2-HYTV` (`versionCode 30`)
+- **APK** : `app-debug.apk` (107581759 octets, signé avec `release.keystore`)
 - **Manifeste** : `version.json` (https://raw.githubusercontent.com/yti4/modern-iptv-ota/main/version.json)
 
-### Nouveautés 4.3.1-HYTV
-- **Couleurs d'accentuation simplifiées** : 4 choix essentiels — **Bleu**, **Vert**, **Rouge** et **Noir / Blanc** adaptatif (noir en Mode Clair, blanc en Mode Sombre avec contraste sombre sur pastilles actives).
-- **Mode Sombre & Verre unifié Hero / Dock** : sélecteur Mode Clair / Mode Sombre couplé aux fonds d'écran Nuit et verre unifié entre le bandeau Héros et le dock inférieur.
-- **Stabilité « Actualiser » & Démarrage** : suppression du téléchargement massif automatique au démarrage/rafraîchissement, débounce `1,5 s` et réinitialisation sécurisée du cache.
+### Nouveautés 4.3.2-HYTV
+- **Gris par défaut** : remplacement du Noir/Blanc par un **Gris** neutre (« entre-deux ») appliqué automatiquement par défaut pour tout le monde, tout en gardant **Bleu**, **Vert**, **Rouge** et **Gris** modifiables dans Réglages.
+- **Contraste Mode Sombre** : correction des en-têtes de Bibliothèque (*Chaînes/Films/Séries à reprendre*) et du texte blanc au focus sur le bouton d'action principal de l'accueil.
+- **Stabilité & Verre unifié** : verre identique Hero / Dock, fonds d'écran Nuit associés au Mode Sombre et actualisation sécurisée sans surcharge au démarrage.
