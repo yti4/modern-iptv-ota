@@ -1,14 +1,14 @@
-# Modern IPTV Android TV - OTA Updates Repository
+# HYTV Android TV - Dépôt des mises à jour OTA
 
-Dépôt public officiel pour la distribution et les mises à jour automatiques OTA (Over-The-Air) de l'application **Modern IPTV** pour Android TV et boîtiers X96.
+Dépôt public officiel pour la distribution et les mises à jour automatiques OTA (Over-The-Air) de l'application **HYTV** pour Android TV, Freebox Player POP, boîtiers X96 et Xiaomi TV Stick.
 
 ## Dernière version publiée
 
-- **Version** : `4.1.0-NATIVE-TVOS` (`versionCode 11`)
-- **APK** : `app-debug.apk` (12 475 358 octets, signé avec `release.keystore`)
+- **Version** : `4.3.0-HYTV` (`versionCode 28`)
+- **APK** : `app-debug.apk` (107 581 777 octets, signé avec `release.keystore`)
 - **Manifeste** : `version.json` (https://raw.githubusercontent.com/yti4/modern-iptv-ota/main/version.json)
 
-### Nouveautés 4.1.0-NATIVE-TVOS
-- **Réseau & Direct TV** : résolution DNS Cloudflare DoH (1.1.1.1) avec repli système, relance automatique des flux Live `.ts` sur nœuds figés ou erreurs `409`/`429`/`502`/`503`, et bascule automatique vers HLS (`.m3u8`) en cas de blocage.
-- **Tampon par chaîne & Latence** : mémorisation du mode (Sport `1.6s`, Standard `3.5s`, Anti-Coupures `10s`) par chaîne avec rattrapage doux en direct.
-- **Stabilité & Sortie propre** : ajout de `CrashGuard` (Safe Mode si crashs répétés, logs rotatifs, délai Kiosk de 20 s après sortie volontaire par double-Retour) et libération immédiate du lecteur Media3 et des appels réseau à la fermeture.
+### Nouveautés 4.3.0-HYTV
+- **Stabilité « Actualiser » & Démarrage** : suppression du chargement massif automatique au démarrage/rafraîchissement (fin des crashs et freezes sur sticks 1 Go RAM), débounce et réinitialisation sécurisée du cache.
+- **Verre unifié Hero & Dock** : style givré strictement identique (transparence, dégradé, bordure et rayon `32dp`) sur l'accueil et les grands écrans.
+- **Mode Sombre & Couleurs d'accentuation** : sélecteur Mode Clair / Mode Sombre (avec variantes Nuit des fonds d'écran) et 6 couleurs d'accentuation personnalisables (Bleu, Violet, Vert, Ambre, Rose, Rouge).
