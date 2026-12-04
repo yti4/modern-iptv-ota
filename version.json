@@ -1,7 +1,7 @@
 {
-    "versionCode":  28,
-    "versionName":  "4.3.0-HYTV",
+    "versionCode":  29,
+    "versionName":  "4.3.1-HYTV",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.3.0-HYTV : Correction des crashs au demarrage/Actualiser, verre unifie Hero \u0026 Dock, Mode Sombre avec fonds Nuit et couleur d\u0027accentuation personnalisable.",
+    "changelog":  "v4.3.1-HYTV : Couleurs d\u0027accentuation Bleu, Vert, Rouge et Noir/Blanc adaptatif (noir en mode clair, blanc en mode sombre) + Mode Sombre et verre unifie Hero/Dock.",
     "mandatory":  false
 }
