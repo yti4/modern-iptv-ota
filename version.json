@@ -1,7 +1,7 @@
 {
-    "versionCode":  27,
-    "versionName":  "4.2.6-HYTV",
+    "versionCode":  28,
+    "versionName":  "4.3.0-HYTV",
     "apkUrl":  "https://github.com/yti4/modern-iptv-ota/releases/download/latest/app-debug.apk",
-    "changelog":  "v4.2.6 : Conserve tous les titres 4K visibles et affiche une fenetre claire (Retour / Essayer avec VLC) lorsqu\u0027un vrai flux 4K/Dolby Vision depasse la capacite materielle 1080p du stick.",
+    "changelog":  "v4.3.0-HYTV : Correction des crashs au demarrage/Actualiser, verre unifie Hero \u0026 Dock, Mode Sombre avec fonds Nuit et couleur d\u0027accentuation personnalisable.",
     "mandatory":  false
 }
